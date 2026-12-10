@@ -13,7 +13,7 @@ A fast, clean, and modern web-based tool to convert native Junos OS configuratio
 
 ## 🚀 Live
 
-Check out the live application: [Junos Config Converter](https://santiago0z.github.io/Junos-Config-Converter/)
+Check out the live application: [Junos Config Converter](https://santiag0z.github.io/junos-confg-converter/)
 
 
 ## ☕ Support the Project
